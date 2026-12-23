@@ -31,7 +31,7 @@ window.SITE_CONFIG = {
   form: {
     provider: "web3forms",
     endpoint: "https://api.web3forms.com/submit",
-    accessKey: "YOUR_WEB3FORMS_ACCESS_KEY",
+    accessKey: "d1bafb80-c809-4127-8d39-861c46ecadc4",
     subject: "New quote request - laredohydroexcavation.com"
   }
 };
